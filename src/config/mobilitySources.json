@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "year": 2026,
+      "direction": "entrante",
+      "spreadsheetId": "1Z0sqf5BCfyP0ryDDVKrWYlN-ZJdr9AJNkQyRVNI_10I",
+      "tabs": {
+        "directorio": "DIRECTORIO",
+        "pregrado": "ENTRANTE - PREGRADO",
+        "posgrado": "ENTRANTE - POSGRADO",
+        "profesores": "ENTRANTE - PROFESORES"
+      }
+    },
+    {
+      "year": 2026,
+      "direction": "saliente",
+      "spreadsheetId": "1fNqB7ZD2hMRXJDkqNzzaGstnXzEU9eBkozRzRk6pOTY",
+      "tabs": {
+        "pregrado": "SALIENTE - PREGRADO",
+        "posgrado": "SALIENTE - POSGRADO",
+        "profesores": "SALIENTE - PROFESORES"
+      }
+    }
+  ]
+}
