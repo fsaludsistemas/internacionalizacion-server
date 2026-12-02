@@ -66,6 +66,14 @@ const getCellByHeaderMatch = (row, headerMap, matcher) => {
   return '';
 };
 
+const isCivilStatusHeader = (header) => (
+  header.includes('estado civil') ||
+  header.includes('estado_civil') ||
+  header.includes('id estado civil') ||
+  header.includes('id_estado_civil') ||
+  header.endsWith('civil')
+);
+
 const getStatusValue = (row, headerMap) => cleanText(
   getCell(row, headerMap, [
     'estado de la solicitud',
@@ -76,7 +84,9 @@ const getStatusValue = (row, headerMap) => cleanText(
     'status',
   ]) ||
   getCellByHeaderMatch(row, headerMap, (header) => (
-    header.includes('estado') || header.includes('situacion') || header.includes('status')
+    !isCivilStatusHeader(header) && (
+      header.includes('estado') || header.includes('situacion') || header.includes('status')
+    )
   )),
 );
 
@@ -93,10 +103,12 @@ const getCellNear = (row, headerMap, aliases, startIndex, maxDistance = 5) => {
 
 const parseCountry = (value) => {
   const raw = cleanText(value);
-  const match = raw.match(/^(\d{3})\s+(.+)$/);
+  const locationParts = raw.split(/\s*,\s*|\s+[-–—]\s+/).filter(Boolean);
+  const countryValue = cleanText(locationParts.at(-1) || raw);
+  const match = countryValue.match(/^(\d{3})\s+(.+)$/);
   return {
     code: match ? match[1] : '',
-    name: cleanText(match ? match[2] : raw),
+    name: cleanText(match ? match[2] : countryValue),
   };
 };
 
@@ -214,8 +226,15 @@ const parseStudentRow = ({ row, headerMap, source, category, directoryMap }) => 
 
 const parseProfessorRow = ({ row, headerMap, source, directoryMap }) => {
   const isIncoming = source.direction === 'entrante';
-  const origin = parseCountry(getCell(row, headerMap, ['pais de la inst. de origen', 'pais de origen']));
-  const destination = parseCountry(getCell(row, headerMap, ['pais de destino']));
+  const genericCountry = getCell(row, headerMap, ['pais']);
+  const origin = parseCountry(
+    getCell(row, headerMap, ['pais de la inst. de origen', 'pais de origen']) ||
+    (isIncoming ? genericCountry : ''),
+  );
+  const destination = parseCountry(
+    getCell(row, headerMap, ['pais de destino']) ||
+    (!isIncoming ? genericCountry : ''),
+  );
   const startDate = cleanText(getCell(row, headerMap, ['fecha inicio']));
   const program = cleanText(getCell(row, headerMap, ['programa academico que le recibe (1)', 'programa academico']));
   const school = cleanText(getCell(row, headerMap, [

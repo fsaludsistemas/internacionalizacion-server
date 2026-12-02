@@ -20,6 +20,86 @@
         "posgrado": "SALIENTE - POSGRADO",
         "profesores": "SALIENTE - PROFESORES"
       }
+    },
+    {
+      "year": 2025,
+      "direction": "entrante",
+      "spreadsheetId": "1l0WdF4fl0qcWyDFHnBee0jUR8CYvtNo60m1qn0TT1QE",
+      "tabs": {
+        "pregrado": "ENTRANTE - PREGRADO",
+        "posgrado": "ENTRANTE - POSGRADO",
+        "profesores": "ENTRANTE - PROFESORES"
+      }
+    },
+    {
+      "year": 2025,
+      "direction": "saliente",
+      "spreadsheetId": "1FCqWT1gy78hCZUF4AIOnvIkLXQX0XcNFnJeO4qn7fzk",
+      "tabs": {
+        "pregrado": "SALIENTE - PREGRADO",
+        "posgrado": "SALIENTE - POSGRADO",
+        "profesores": "SALIENTE - PROFESORES"
+      }
+    },
+        {
+      "year": 2024,
+      "direction": "entrante",
+      "spreadsheetId": "1Mxg3aoXBhMkNG4Cyvwe3JQOUyzv55SbFmxvSddxAbyg",
+      "tabs": {
+        "pregrado": "ENTRANTE - PREGRADO",
+        "posgrado": "ENTRANTE - POSGRADO",
+        "profesores": "ENTRANTE - PROFESORES"
+      }
+    },
+    {
+      "year": 2024,
+      "direction": "saliente",
+      "spreadsheetId": "1W01Gnfn0BFgVdppTAKs6OIr6nTWbCMUEVL30MbjJjtw",
+      "tabs": {
+        "pregrado": "SALIENTE - PREGRADO",
+        "posgrado": "SALIENTE - POSGRADO",
+        "profesores": "SALIENTE - PROFESORES"
+      }
+    },
+            {
+      "year": 2023,
+      "direction": "entrante",
+      "spreadsheetId": "1qrrTdTQAuPU-AptK6atMOw6vP8ri5HwP6lDfOFpRSFw",
+      "tabs": {
+        "pregrado": "ENTRANTE - PREGRADO",
+        "posgrado": "ENTRANTE - POSGRADO",
+        "profesores": "ENTRANTE - PROFESORES"
+      }
+    },
+    {
+      "year": 2023,
+      "direction": "saliente",
+      "spreadsheetId": "1L-dGlQWPCIQkzelcp94SRnXXyo5KPcHYodJvfU0krKY",
+      "tabs": {
+        "pregrado": "SALIENTE - PREGRADO",
+        "posgrado": "SALIENTE - POSGRADO",
+        "profesores": "SALIENTE - PROFESORES"
+      }
+    },
+            {
+      "year": 2022,
+      "direction": "entrante",
+      "spreadsheetId": "1oz-bAtI4flBtiWXMqB1rdj-yEzmMKuJRKNUVd7Ag7tU",
+      "tabs": {
+        "pregrado": "ENTRANTE - PREGRADO",
+        "posgrado": "ENTRANTE - POSGRADO",
+        "profesores": "ENTRANTE - PROFESORES"
+      }
+    },
+    {
+      "year": 2022,
+      "direction": "saliente",
+      "spreadsheetId": "1rxYEsPGCA4hS4-rA5xATCCx500o9wRNwIxv3uGobCHc",
+      "tabs": {
+        "pregrado": "SALIENTE - PREGRADO",
+        "posgrado": "SALIENTE - POSGRADO",
+        "profesores": "SALIENTE - PROFESORES"
+      }
     }
   ]
 }
