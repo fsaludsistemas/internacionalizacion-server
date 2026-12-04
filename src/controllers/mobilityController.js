@@ -212,7 +212,7 @@ const parseStudentRow = ({ row, headerMap, source, category, directoryMap }) => 
     destinationCountryCode: destination.code,
     originInstitution: cleanText(getCell(row, headerMap, ['universidad de procedencia'])),
     destinationInstitution: cleanText(getCell(row, headerMap, ['universidad - institucion receptora', 'universidad receptora'])),
-    cityDestination: cleanText(getCell(row, headerMap, ['ciudad sede'])),
+    cityDestination: cleanText(getCell(row, headerMap, ['ciudad sede', 'ciudad-sede', 'ciudad - sede'])),
     homeProgram,
     program,
     programCode: cleanText(programCode),
